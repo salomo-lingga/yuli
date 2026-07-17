@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:.3s;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h3{
+    color:#2563eb;
+    font-size:25px;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin:10px 0;
+    color:#0f172a;
+}
+
+.hero-text h2{
+    color:#475569;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    object-fit:cover;
+    border:8px solid #2563eb;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:13px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-right:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.btn2{
+    display:inline-block;
+    border:2px solid #2563eb;
+    color:#2563eb;
+    padding:13px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn2:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* ================= SECTION ================= */
+
+section{
+    padding:90px 8%;
+}
+
+section h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#0f172a;
+}
+
+/* ================= CARD ================= */
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card h4{
+    margin-bottom:15px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+/* ================= SKILLS ================= */
+
+.skill{
+    margin-bottom:25px;
+}
+
+.progress{
+    width:100%;
+    height:14px;
+    background:#dbe4f3;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:8px;
+}
+
+.bar{
+    height:100%;
+    border-radius:20px;
+    background:linear-gradient(90deg,#2563eb,#38bdf8);
+}
+
+.ninety{
+    width:90%;
+}
+
+.eightyfive{
+    width:85%;
+}
+
+.eighty{
+    width:80%;
+}
+
+/* ================= CERTIFICATE ================= */
+
+.certificate{
+    display:flex;
+    gap:40px;
+    align-items:center;
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.certificate img{
+    width:360px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.certificate h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    text-align:center;
+}
+
+.contact a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:60px;
+    height:60px;
+    margin:15px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    font-size:26px;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    transform:translateY(-8px);
+    background:#1d4ed8;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-image img{
+    width:260px;
+    height:260px;
+}
+
+.certificate{
+    flex-direction:column;
+}
+
+nav{
+    display:none;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.hero-text h2{
+    font-size:22px;
+}
+
+section h2{
+    font-size:30px;
+}
+
+.btn,
+.btn2{
+    display:block;
+    margin:10px auto;
+}
+
+}
